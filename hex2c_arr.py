@@ -1,6 +1,5 @@
 import sys
 
-
 def hex_to_c_array(hex_str: str, lsb: bool = False) -> str:
     # Clean common separators or 0x prefixes
     cleaned = hex_str.strip().replace("0x", "").replace(":", "").replace(" ", "")
